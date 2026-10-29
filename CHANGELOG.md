@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.3.1] - 2026-10-29
+
+**Two skills catch up.**
+
+Changed: `google-ads` gains a Search ads (RSA) section: no pinning, the ad group's
+keywords as written in at least five headlines and in three descriptions out of four,
+always 15 headlines and 4 descriptions, a `{KeyWord:…}` and a `{LOCATION(City)}`
+headline, sitelinks and images set at campaign level, and ad strength read in the
+interface rather than the API. `playbook` adds four checks: adversarial reviewers brief
+to report before their turn limit and cross-check anything public against private data,
+a stuck main-branch check starts by looking at the self-hosted runner, the host of
+embedded content is read on a real response before allowing it, and every new Supabase
+redirect address is registered before going live.
+
 ## [0.3.0] - 2026-10-28
 
 **Five skills join the loop, and the published ones catch up with seven weeks of client work.**
