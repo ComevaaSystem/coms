@@ -111,8 +111,10 @@ s'empile pas. Chaque changement se date dans un journal tenu à côté de ce fic
   remplacée par des données fictives pendant le test n'est pas testée : chaque échange avec un
   service extérieur passe au moins une fois en vrai avant de dire livré (un bouton qui passe
   ses tests sur des données simulées peut casser au premier vrai clic).
-- Avant la prod : revue contradictoire par des agents qui n'ont pas vu le raisonnement ; ils
-  ne remontent que la justesse et les exigences.
+- Avant la prod : revue contradictoire par des agents qui n'ont pas vu le raisonnement,
+  briefés pour rendre leur rapport avant leur limite de tours ; ils ne remontent que la
+  justesse et les exigences. Ce qui part en public, ils le recoupent avec les données
+  privées : un client se reconnaît sans son nom (gabarit recopié, offre à peine déguisée).
 - Deux corrections ratées : repartir d'une discussion neuve avec un meilleur brief.
 - Un tri, un filtre ou un rattachement se juge sur ce qu'il REND, relu ligne par ligne contre
   la source jusqu'à ce que le compte tombe juste, pas sur sa règle : une règle juste sur le
@@ -122,8 +124,11 @@ s'empile pas. Chaque changement se date dans un journal tenu à côté de ce fic
 
 - Une modification n'est en ligne qu'une fois publiée ou déployée : vérifier que la version qui tourne
   est la nouvelle (workflow n8n publié, déploiement terminé, `?v=N` contre le cache ; serveur
-  MCP : un outil neuf n'apparaît qu'une fois le serveur redéployé et la connexion rechargée),
-  et ne demander à l'utilisateur de relancer qu'après l'avoir vérifié.
+  MCP : un outil neuf, ou une valeur neuve au catalogue d'un outil, n'est accepté qu'une fois
+  le serveur redéployé et la connexion rechargée), et ne demander à l'utilisateur de relancer
+  qu'après l'avoir vérifié. Une vérification de la branche principale « en attente » depuis
+  plus de 2 minutes : regarder d'abord si le vérificateur auto-hébergé est allumé
+  (`gh api repos/<dépôt>/actions/runners`), sinon la mise en ligne attend sans rien dire.
 - Déployer par git depuis un dossier propre aligné sur la prod, jamais depuis le dossier de
   travail. Une variable d'environnement ne compte qu'au déploiement suivant.
 - Fusionner sans attendre l'accord seulement si la règle du dépôt le permet, s'il n'y a pas de
@@ -166,7 +171,8 @@ s'empile pas. Chaque changement se date dans un journal tenu à côté de ce fic
   pour toutes ses pages : un déclencheur « Facebook Lead Ads » allumé ailleurs avec la même app
   la prend sans prévenir ; si plus rien n'arrive, lire d'abord l'abonnement de l'app.
 - API : relever la forme sur un appel brut avec ses propres accès, jamais sur un connecteur
-  qui la reformate ; une réponse vide se recoupe avec une autre source avant d'y croire, et un
+  qui la reformate, et l'hôte d'où vient un contenu affiché (iframe, image) sur une vraie
+  réponse avant d'écrire la règle qui l'autorise ; une réponse vide se recoupe avec une autre source avant d'y croire, et un
   script qui lit un état juste après l'événement le relit quelques fois avant de conclure
   (l'API a du retard) ; vérifier la page 2 (pagination ignorée en silence), lire le détail
   plutôt que la liste, mesurer le coût réel d'un appel avant d'automatiser. Avant de changer
@@ -183,7 +189,9 @@ s'empile pas. Chaque changement se date dans un journal tenu à côté de ce fic
   le lit (ce qui s'est passé, la conséquence, la suite), et muet sur un raté isolé qu'un
   passage suivant répare.
 - Supabase : clé publique dans le navigateur = la RLS est la seule frontière ; jamais
-  d'« ignorer l'erreur » autour d'une règle de sécurité ; ne lire que les colonnes utiles.
+  d'« ignorer l'erreur » autour d'une règle de sécurité ; ne lire que les colonnes utiles ;
+  toute adresse de retour neuve (site, app) s'ajoute aux Redirect URLs avant la mise en
+  ligne, sinon Supabase renvoie sans rien dire vers son adresse par défaut.
 - Un service à crédits s'arrête en silence à zéro : recharge automatique ou alerte.
 - Une donnée qui ne remonte pas : regarder d'abord à quel compte elle a été rattachée.
 
