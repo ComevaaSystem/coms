@@ -49,6 +49,27 @@ exact match comme stratégie par défaut.
 - **Recommandations auto-appliquées : désactivées au setup** : elles activent du broad
   en douce.
 
+## Annonces Search (RSA)
+
+La qualité de l'annonce (de « Médiocre » à « Excellente ») dépend d'abord de ces règles.
+
+- **Aucune épingle.** Une épingle bride les combinaisons et fait tomber la qualité de
+  l'annonce. La ville et la preuve se placent dans le lot, pas en position fixe.
+- **Les mots-clés du groupe, tels quels, dans les titres** : 5 titres au moins qui
+  reprennent les mots-clés les plus affichés (« Plombier à Brest »), plus un titre
+  `{KeyWord:…}`. Jamais un mot-clé qui ne se lit pas en français, ni une ville sans son
+  accent.
+- **Les mots-clés aussi dans les descriptions** : 3 descriptions sur 4 en contiennent un.
+- **15 titres et 4 descriptions, toujours 4** : une annonce à 2 ou 3 descriptions plafonne
+  à « Moyenne ». Tout chiffre cité est vérifié.
+- **Un titre `{LOCATION(City)}`** (« Plombier à {LOCATION(City)} ») en plus du titre
+  `{KeyWord:…}`, seulement dans les groupes génériques : un groupe ciblé sur une ville
+  touche aussi des gens qui cherchent depuis ailleurs.
+- **Liens annexes et images posés au niveau de la campagne**, et vérifiés dans
+  l'interface : ceux du compte ne s'affichent pas toujours.
+- **La qualité se lit dans l'interface Google Ads**, qui la recalcule tout de suite ; l'API
+  reste « En calcul » pendant des heures.
+
 ## Enchères
 
 Séquence : Max Conversions sans cible → tCPA une fois 30+ conv/mois → cible posée sur le
