@@ -172,8 +172,8 @@ s'empile pas. Chaque changement se date dans un journal tenu à côté de ce fic
   la prend sans prévenir ; si plus rien n'arrive, lire d'abord l'abonnement de l'app.
 - API : relever la forme sur un appel brut avec ses propres accès, jamais sur un connecteur
   qui la reformate, et l'hôte d'où vient un contenu affiché (iframe, image) sur une vraie
-  réponse avant d'écrire la règle qui l'autorise ; une réponse vide se recoupe avec une autre source avant d'y croire, et un
-  script qui lit un état juste après l'événement le relit quelques fois avant de conclure
+  réponse avant d'écrire la règle qui l'autorise ; une réponse vide se recoupe avec une
+  autre source avant d'y croire, et un script qui lit un état juste après l'événement le relit quelques fois avant de conclure
   (l'API a du retard) ; vérifier la page 2 (pagination ignorée en silence), lire le détail
   plutôt que la liste, mesurer le coût réel d'un appel avant d'automatiser. Avant de changer
   une valeur écrite chez un tiers, lire le type du champ : une liste fermée refuse ce qu'elle
