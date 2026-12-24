@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.4.0] - 2026-12-24
+
+**The rules every platform shares get their own skill.**
+
+New: `methode-ads` holds what is true on every ad platform: measurement before any
+campaign, nothing switched on or off without an explicit yes, fourteen days untouched after
+a change, which platform leads and how to split a budget, no audience network, no
+retargeting, no customer list, how to judge a campaign and how long a test must run. It
+also says which rule wins when two collide. It is read before the platform playbook.
+
+Changed: `meta-ads`, `google-ads` and `linkedin-ads` are rewritten on top of it, and each
+rule now says whether it was proven in production, read elsewhere or is a house choice.
+On Meta, broad and interest audiences are launched side by side instead of broad alone,
+dynamic creative only on request, and a section covers age, area, instant forms and app
+installs. On LinkedIn, bidding for conversions replaces manual CPC. On Google, customer
+lists are out, even as a signal. `plan-media` and `brief-creas` tag every campaign and
+angle with one of five stages of awareness, and `brief-creas` adds a value proposition
+test for new accounts. `figma-ads` checks that a background behind a text fits that text.
+`relecteur-fr` covers messages to a client. Skill descriptions are quoted so that a strict
+YAML reader accepts them. `playbook` is rewritten in shorter rules, with
+new ones on simulating before building, end to end tests, test accounts and migrations.
+
 ## [0.3.1] - 2026-12-21
 
 **Two skills catch up.**

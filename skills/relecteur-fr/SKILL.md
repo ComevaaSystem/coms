@@ -1,6 +1,6 @@
 ---
 name: relecteur-fr
-description: Relit tout texte français comme un rédacteur français natif senior (le niveau des meilleures équipes éditoriales françaises, Alan, Qonto, Agicap, deux.io) et le rend clair, naturel, compréhensible du premier coup. Chasse ce qui sonne traduit de l'anglais, le jargon, les phrases à deux lectures, les tics d'IA, les fautes et la typographie, sans rien inventer. Vaut pour tout ce qui sort : pages de site, titres et descriptions SEO, annonces (titres, accroches, descriptions), mots-clés, posts LinkedIn, carrousels, visuels, mails, messages, présentations, fiches, écrans d'application. Déclencher AVANT DE LIVRER tout texte français destiné à d'autres lecteurs, y compris quand un autre skill l'a écrit (brief-creas, brief-ugc, plan-media, figma-ads, kit-creatives), et dès que l'utilisateur demande de relire, corriger, « mettre en bon français », ou trouve qu'un texte « n'est pas français », même sans dire « relecture ».
+description: 'Relit tout texte français comme un rédacteur français natif senior (le niveau des meilleures équipes éditoriales françaises, Alan, Qonto, Agicap, deux.io) et le rend clair, naturel, compréhensible du premier coup. Chasse ce qui sonne traduit de l''anglais, le jargon, les phrases à deux lectures, les tics d''IA, les fautes et la typographie, sans rien inventer. Vaut pour tout ce qui sort : pages de site, titres et descriptions SEO, annonces (titres, accroches, descriptions), mots-clés, posts LinkedIn, carrousels, visuels, mails, messages, présentations, fiches, écrans d''application. Déclencher AVANT DE LIVRER tout texte français destiné à d''autres lecteurs, y compris quand un autre skill l''a écrit (brief-creas, brief-ugc, plan-media, figma-ads, kit-creatives), et dès que l''utilisateur demande de relire, corriger, « mettre en bon français », ou trouve qu''un texte « n''est pas français », même sans dire « relecture ».'
 ---
 
 # Le relecteur français natif
@@ -128,6 +128,15 @@ ouvre parlent le même français que lui.
 **LinkedIn.** Quand l'auteur a une voix orale assumée (directe, ironique), la relecture
 corrige ce qui sonne traduit, faux ou IA, jamais le registre parlé. Une tournure orale
 assumée reste ; un calque part.
+
+**Message à un client (messagerie, mail).** Il garde la voix de celui qui l'envoie : la
+tournure orale reste, seules les fautes et les phrases bancales se corrigent.
+- Un paragraphe court par idée, séparés par une ligne vide.
+- Le moment concret plutôt qu'une formule : « reçu hier soir », pas « reçu dans le
+  cadre de nos échanges ».
+- Ce qu'on attend du client se demande, avec un point d'interrogation : « Est-ce que c'est
+  possible de votre côté de… ? ». Jamais « Il suffit de… » : ça fait la leçon.
+- Le résultat attendu reste prudent : « Normalement, la page sera plus rapide ».
 
 **Le texte d'une marque.** Sa charte et son ton passent avant les goûts du relecteur :
 son tutoiement ou son vouvoiement, ses mots, ses noms de produits, la façon dont elle se

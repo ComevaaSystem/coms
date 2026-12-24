@@ -293,6 +293,10 @@ Réponse inline, dans cet ordre :
   compteur, pas de palette Tailwind par défaut. Le style vient de la charte. Si `anti-slop-ui` est
   disponible, son contrat de génération s'applique aussi aux choix visuels faits dans Figma.
 - **Aucun tiret long** dans un texte posé sur un visuel.
+- **Un aplat derrière un texte épouse ce texte** (fond blanc, étiquette, surlignage). Sa largeur = la
+  ligne la plus longue + ses marges, jamais une largeur fixe du gabarit. Un texte qui passe à la ligne
+  se met à la largeur la plus étroite qui garde son nombre de lignes, et le cadre parent se recale
+  dessus. À vérifier sur CHAQUE visuel avant de montrer.
 - **Aucun chiffre sans sa ligne dans le registre**, avec sa source et sa date.
 
 ---

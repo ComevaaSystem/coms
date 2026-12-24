@@ -1,177 +1,208 @@
 ---
 name: meta-ads
-description: Doctrine Meta Ads 2026 : consolidation du compte, audiences larges Advantage+, la créa comme ciblage (Andromeda), signal CAPI et Conversion Leads, lead gen instant forms vs landing. Déclencher dès qu'il est question de stratégie, structure, audit ou optimisation Meta/Facebook/Instagram Ads pour un client, en appui de plan-media. Ne remplace pas le plan : dit comment la plateforme se travaille en 2026.
+description: 'Le playbook Meta Ads (Facebook, Instagram) : structure, audiences et zone, âge, placements, créa comme ciblage, formulaire Meta ou page, signal CAPI, ce que Meta active seul. Déclencher dès qu''il est question de stratégie, structure, pose, audit ou optimisation Meta pour un client, après la méthode générale (methode-ads) et avant le playbook du client.'
 ---
 
-# Meta Ads : doctrine 2026
+# Meta Ads : le playbook
 
-Matière recoupée en août 2026, mise à jour en octobre 2026 (Meta Engineering, Jon Loomer,
-études d'agences, doc officielle). **Avant tout arbitrage important, vérifier en ligne ce
-qui a bougé** : Meta change plus vite que les trois autres régies réunies. Ce fichier donne la
-doctrine et les ordres de grandeur, pas un état gelé.
+Se lit après la méthode générale (`methode-ads`), qui porte ce qui vaut sur toutes les régies
+(mesure, allumage, budget, 14 jours, tests, visuels, choix de sécurité) et ce qui l'emporte
+quand deux règles se croisent. **Meta change plus vite que les trois autres régies réunies :
+avant tout arbitrage important, vérifier en ligne ce qui a bougé.**
 
-Articulation : `plan-media` décide où va le budget ; ce skill dit comment le compte se
-structure et se pilote. La doctrine maison (**audiences larges, voire intérêt en
-suggestion, jamais de retargeting**) est ALIGNÉE avec l'état de l'art 2026 et avec la
-position officielle de Meta. Ne pas la rediscuter, l'appliquer.
+Chaque règle porte sa marque : **prouvée en production**, **lue ailleurs** (doc Meta, Meta
+Engineering, Jon Loomer, études d'agences) ou **choix de la maison**. Une section annonce la
+sienne en tête ; une ligne qui en porte une autre le dit.
 
-## Le renversement de la période : la créa EST le ciblage
+## La créa EST le ciblage
 
-Depuis Andromeda (le moteur déployé fin 2025), le système lit le CONTENU de l'annonce
-pour prédire à qui la montrer. Conséquences mesurées :
+*Section lue ailleurs, sauf mention.*
 
-- Un manque de diversité créative se paie en CPM sur le compte entier.
-- Un concept s'épuise en **2-3 semaines** (contre 6+ en 2024).
-- **15-20 créas actives par ad set**, en CONCEPTS réellement différents (angle,
-  émotion, format) : l'algo groupe les variantes cosmétiques comme une seule entité.
-- Le mix gagnant : statique simple + vidéo verticale courte + carrousel. L'UGC filmé
-  au téléphone bat toujours le léché, mais le statique fait son retour. Les Reels
-  fatiguent ~40 % plus vite que le Feed.
-- Résumé praticien : « 80 % creative ops, 20 % media buying ». L'énergie économisée
-  sur le ciblage se réinvestit intégralement en volume/diversité créa et en signal.
+Depuis Andromeda (le moteur déployé fin 2025), Meta lit le CONTENU de l'annonce pour prédire à
+qui la montrer. GEM est le modèle central unique de la diffusion depuis le 13/10/2026.
 
-Fatigue : rafraîchir quand les trois seuils se cumulent (fréquence > 3,5 sur 7 jours ET
-engagement −25 % ET coût par résultat +30 %).
+- Un manque de diversité créative se paie en coût par mille sur le compte entier.
+- Un concept s'épuise en **2 à 3 semaines** (contre 6 et plus en 2024). D'où les quatre visuels
+  neufs par semaine de la méthode générale.
+- **Des CONCEPTS réellement différents** (angle, émotion, format) : Meta groupe les variantes
+  cosmétiques comme une seule annonce. Un visuel neuf peut être une variante de texte sur un
+  concept validé.
+- « 15 à 20 visuels actifs par ensemble » : lu ailleurs, jamais mesuré en production, ce n'est pas
+  une cible.
+- **Vidéo contre statique : pas d'écart** quand les deux ont du volume (prouvée en production).
+- Le mix gagnant : statique simple, vidéo verticale courte, carrousel. Le filmé au téléphone bat
+  le léché ; les Reels fatiguent environ 40 % plus vite que le fil.
+- Fatigue, un repère et pas une règle de coupe : fréquence au-dessus de 3,5 sur 7 jours ET
+  engagement en baisse de 25 % ET coût par résultat en hausse de 30 %.
+- **Colonne « Diversité créative »** d'Ads Manager (estimée, en développement) : elle note chaque
+  ensemble sur la ressemblance VISUELLE des images ; changer un titre ou un bouton ne la fait pas
+  bouger. La lire avant d'ajouter des visuels.
 
-- **Colonne « Diversité créative »** (Ads Manager, « estimée et en développement ») :
-  note chaque ad set Faible / Moyenne / Élevée sur la ressemblance VISUELLE des images et
-  des miniatures. Changer le titre ou le bouton ne la fait pas bouger. La lire avant
-  d'ajouter des visuels ; sa lecture par l'API n'est pas vérifiée.
-- **GEM** est devenu le modèle central unique de toute la diffusion (Meta Engineering,
-  octobre 2026) : rien à régler, mais la règle « des concepts vraiment différents » s'en
-  trouve renforcée.
+## Structure
 
-## Structure : consolidation radicale
+*Section lue ailleurs, sauf mention.*
 
-- **3-5 campagnes TOTAL par compte**, 1-3 ad sets par campagne. Une campagne par
-  objectif réel et mandat budgétaire, pas une par hypothèse d'audience.
-- La diversité se met dans les CRÉAS, pas dans les ad sets. Test Meta : 1 ad set ×
-  25 créas = +17 % de conversions à −16 % de coût vs 5 ad sets × 5 créas.
-- **Learning : ~50 événements d'optimisation / 7 jours / ad set.** Budget hebdo par
-  ad set ≈ CPA cible × 50. À 2 000 €/mois avec un CPL à 15 €, UN seul ad set de
-  prospection est mathématiquement viable ; à 30 k€, 3-5.
-- Des ad sets qui se chevauchent sont dédupliqués dans l'enchère : zéro reach en plus,
-  que de l'auto-concurrence. Segmenter reste légitime pour : géos économiquement
-  distinctes, tests isolés, verticales réglementées.
-- Sous CBO, le CPA d'ad set n'est pas fiable : **mesurer au niveau campagne**.
-- Advantage+ leads/sales est le défaut recommandé, mais le reporting plateforme
-  d'Advantage+ sur-attribue (~12 points vs incrémental mesuré) : le juger sur le CRM,
-  pas sur Ads Manager.
-
-## Créa dynamique ou annonces classiques : jamais tranché seul
-
-**Avant tout lancement, et toujours quand il y a beaucoup de visuels, poser la question
-« dynamique ou classique ? » à l'utilisateur, avec une recommandation et sa raison.**
-
-- **La règle par défaut** : ce que Meta pousse et qui nourrit son algorithme (hier le
-  broad, aujourd'hui la créa dynamique et le format flexible), Meta finit par le favoriser.
-  On l'essaie, sauf refus explicite de l'annonceur.
-- **Dynamique** : budget trop petit pour se répartir (≈ 25 €/jour par ad set), urgence
-  de volume, textes qui vont avec n'importe quel visuel. Une seule annonce par ad set,
-  10 visuels au plus ; si images et vidéos sont mêlées, Meta place seul (pas de règle
-  story ou feed) ; changer un visuel relance l'apprentissage de toute l'annonce.
-- **Classique** : lire quel visuel gagne (revue hebdomadaire, on coupe les perdants), un
-  texte attaché à un visuel, story et feed chacun à sa place, ajout de visuels chaque
+- **Par défaut, chaque lancement pose deux ensembles qui se testent l'un contre l'autre** : une
+  audience large (Advantage+) et une par centres d'intérêt, et dans chacun une annonce par visuel
+  (choix de la maison). Le client peut n'en garder qu'un : il est prévenu qu'il ne
+  saura pas lequel marche.
+- **La créa dynamique ne se pose que sur demande du client** (une seule annonce, 10 visuels au
+  plus, Meta place seul images et vidéos ; changer un visuel relance l'apprentissage de toute
+  l'annonce). L'annonce classique permet de lire quel visuel gagne et d'ajouter les visuels de la
   semaine sans toucher au reste.
-- Format flexible : réservé aux ventes et aux applis ; refusé sur « site + formulaire ».
-  Aucune page officielle de Meta ne tranche entre les deux modes.
+- **3 à 5 campagnes AU TOTAL par compte**, 1 à 3 ensembles par campagne. Une campagne par
+  objectif réel et mandat budgétaire, pas une par hypothèse d'audience. La diversité se met dans
+  les créas, pas dans les ensembles.
+- **Apprentissage : environ 50 contacts par semaine et par ensemble.** Budget hebdomadaire d'un
+  ensemble ≈ coût par contact visé × 50. Sous ce volume, le dire avec le budget proposé.
+- Des ensembles qui se chevauchent sont dédupliqués dans l'enchère : zéro portée en plus. Un
+  ensemble large et un ensemble d'intérêts côte à côte ne sont pas concernés (voir Audiences).
+  Segmenter reste légitime pour des zones économiquement distinctes, des tests isolés, les
+  catégories réglementées.
+- Sous budget de campagne (CBO), le coût par contact d'un ensemble n'est pas fiable : **mesurer
+  au niveau de la campagne**.
+- **Un minimum de dépense d'ensemble se pose en pourcentage du budget de la campagne, jamais en
+  euros** (choix de la maison) : il suit le budget quand celui-ci change, alors qu'un
+  minimum en euros reste figé et finit par prendre tout le budget, ou presque rien. On en pose un
+  sur l'ensemble que Meta laisse sans dépense quand on veut qu'il soit vraiment testé.
+- Le rapport d'Advantage+ sur-attribue (environ 12 points face à l'incrémental mesuré).
+- Format flexible : réservé aux ventes et aux applications ; refusé sur « site + formulaire ».
 
-## Audiences
+## Audiences, zone et âge
 
-- **Advantage+ audience sans suggestions** bat le detailed targeting et les lookalikes
-  en volume ET en qualité (mesuré). Les intérêts et lookalikes ne servent plus que de
-  SUGGESTIONS de démarrage sur un compte froid : le « voire intérêt » de la doctrine.
-- **Le retargeting ne s'ajoute jamais**, et pas par principe : le broad sert DÉJÀ les
-  audiences chaudes automatiquement, un étage séparé cannibalise, ~60 % de ses
-  conversions sont non incrémentales (lift tests), et sous 1 000 personnes un pool
-  n'apprend rien. Aux budgets courants, c'est redondant ET non mesurable.
-- **Exclusions ≠ retargeting** : exclure clients existants et leads déjà soumis reste
-  la règle. Une liste clients uploadée sert de seed de signal, pas de cible.
-- **Garde-fou lead gen sur du broad** : Meta chasse le lead facile, jusqu'à envoyer l'essentiel
-  du budget sur les tranches d'âge les plus hautes. Sur des cibles jeunes, poser l'âge max en contrôle et
-  surveiller le breakdown par âge chaque semaine. Non négociable.
+- **Large et intérêts se valent** (prouvée en production ; la littérature dit que le large gagne, ce
+  n'est pas ce qu'on mesure). On lance les deux et on garde celui qui gagne. Les intérêts : trois
+  à cinq, larges, tirés du métier du client et cherchés chez Meta, jamais inventés. Les textes
+  sont les mêmes sur chaque annonce d'une campagne par défaut.
+- **Dans l'ensemble par centres d'intérêt, l'audience Advantage+ se coupe** : sinon Meta ne lit les
+  intérêts que comme une piste, et les deux ensembles visent les mêmes gens (prouvée en production).
+- **Âge : 18 à 65 ans recommandé**, Meta trouve seul les bons âges. Sous l'audience Advantage+,
+  l'âge n'est qu'une suggestion : **Meta refuse un âge maximum sous 65 ans ou un âge minimum
+  au-dessus de 25 ans** (sous-code 1870189). Un âge ferme exige l'audience Advantage+ coupée.
+  L'âge se propose, il ne se devine jamais. Le sexe ne se cible pas.
+- Sur une cible jeune, regarder chaque semaine la part de dépense par âge : Meta chasse le
+  contact facile (lu ailleurs).
+- **Zone : « la ville seule, ou la ville et ses alentours ? »**, toujours demandé. La ville seule :
+  ses codes postaux. Ses alentours : un rayon de 17 à 80 km (règle de Meta ; 20 km pour la ville
+  et sa première couronne, 40 km pour l'agglomération), jamais deviné. En catégorie spéciale
+  (logement, emploi, crédit) : 25 km au moins, sans code postal ni centres d'intérêt.
+- Le type de lieu ne se touche pas : Meta a retiré « y vit » (refus 1870194). Une zone se resserre
+  par exclusion de codes postaux.
 
-## Placements : Meta les reprend
+## Placements
 
-- **Fin du choix manuel des placements** pour les objectifs Prospects, Ventes,
-  Interactions et App (octobre 2026 ; notoriété et trafic le gardent « pour
-  l'instant »). Ce qui reste : les exclusions par objectif AU NIVEAU DU COMPTE, les règles
-  de valeur par placement (elles baissent l'enchère, jusqu'à −90 %, sans jamais couper),
-  et la personnalisation des visuels par placement : c'est elle qui tient « story ET feed,
-  chacun à sa place ». L'API n'en dit encore rien : tout envoi par l'API se teste d'abord en
-  `validate_only`.
-- **Instagram Explore** n'existe plus en v26.0 de l'API (le demander renvoie une erreur).
-
-## Signal et optimisation
-
-- **Pixel + CAPI ensemble, dédupliqués par `event_id`** : l'hybride capte 90-98 % des
-  événements contre 60-80 % pour le pixel seul. Event Match Quality cible > 6/10.
-  Le setup CAPI un clic existe depuis 2026 : l'excuse technique a disparu.
-- **Optimiser sur un événement qui produit ≥ 50 occurrences/semaine.** Un événement
-  rare = Learning Limited à vie ; remonter d'un cran dans le funnel tant que le volume
-  ne suit pas.
-- **Conversion Leads** (le vrai levier CRM) : renvoyer les étapes HubSpot (SQL, RDV)
-  via CAPI et optimiser sur l'étape aval au lieu du lead brut. Prérequis : instant
-  forms, ~50 leads/semaine, étape cible atteinte par 1-40 % des leads sous 28 jours,
-  upload au moins quotidien. Atteignable dès ~10-15 k€/mois en B2C. C'est exactement
-  la boucle ads → CRM au coût par étape.
-- **Événements en séquence : le lead qualifié SANS formulaire instantané** (Jon Loomer,
-  octobre 2026, en test, pas encore documenté par Meta). Objectif Prospects, lieu de
-  conversion Site web, « Maximiser le nombre de prospects qualifiés » : deux événements
-  dans l'ordre (Lead, puis l'étape CRM renvoyée par CAPI). Attribution Standard
-  seulement, seuil inconnu (~30 sur 7 jours selon l'auteur). C'est la voie quand le
-  formulaire vit sur le site (Typeform, Tally, formulaire HubSpot).
-- **Le renvoi CRM n'est pas toujours à construire** : l'intégration native HubSpot envoie
-  les étapes du cycle de vie à la Conversions API (formulaires HubSpot seulement, pixel
-  posé par HubSpot, 5 événements en Starter, 50 en Pro, et rien avant la création de
-  l'événement).
-- **Ce qui reset le learning** (durci en 2026) : budget ±20 %, bid strategy, audience,
-  ajout de créas, changement d'événement. Scaling : +20-25 % tous les 3-4 jours max.
-  L'erreur la plus chère : « réparer » une campagne dans ses premiers jours.
-  Meta ne publie aucun pourcentage pour le budget (« selon l'ampleur ») : les 20 % sont une
-  règle de praticiens.
-- **Garde d'un pilotage par agent** : un même objet se touche une fois par jour au plus,
-  jamais pendant l'apprentissage (`learning_stage_info` = LEARNING), et les changements se
-  groupent en un seul passage. Meta bloque une heure au-delà de 4 changements de budget
-  par heure sur un ad set (erreur 613). Les outils d'automatisation du marché (Bïrch,
-  Madgicx) appliquent la même garde.
+- **Jamais d'Audience Network** (méthode générale). Le vrai verrou est au niveau du COMPTE
+  (Paramètres publicitaires, Contrôles des emplacements, les deux cases décochées) : à poser sur
+  tout compte suivi. Sans plateformes déclarées, un ensemble créé par l'API prend l'Audience
+  Network : les plateformes se nomment toujours (Facebook, Instagram, Messenger, Threads), sans
+  lui. Avant de conclure qu'il ne diffuse pas, lire la dépense par plateforme.
+- **Les places ne se choisissent plus à la main** pour les objectifs Prospects, Ventes,
+  Interactions et Application (lu ailleurs, 12/10/2026) : on ne les fait pas choisir au client.
+  Reste à régler : les exclusions par objectif au niveau du compte, et le visuel par placement,
+  qui tient « story et carré, chacun à sa place ». Ce qui part s'éprouve en `validate_only`.
+- **Jamais de médias ajoutés par Meta** (Related Media, Flex media) ni d'IA générative sur
+  l'annonce (méthode générale).
+- **Les retouches Advantage+ de l'annonce sont laissées à Meta par défaut**, réduites à celles qui
+  ne changent ni le média ni le message (bouton, luminosité, commentaire mis en avant, résumé de
+  la page) ; le playbook d'un client peut les couper (choix de la maison).
+- Instagram Explore n'existe plus en v26.0 de l'API.
 
 ## Ce que Meta active seul, à refuser
 
-- **Navigation produit** : allumée par défaut fin octobre 2026 sur les annonces
-  existantes, sauf refus dans l'avis d'Ads Manager, compte par compte (aucune API connue).
-  Elle détourne le clic avant le site, donc casse le trajet annonce → page →
-  formulaire → CRM.
-- **Tests d'IA générative** (une page générée qui remplace le site ; signalés, non
-  vérifiés) : à couper dans les paramètres publicitaires de chaque compte.
-- **Conditions du libre-service (fin octobre 2026)** : Meta peut tester sur la diffusion
-  et les prix, lit les sites avec des robots, et l'annonceur répond des contenus générés
-  par l'IA. À dire à l'annonceur.
+*Faits lus ailleurs ; les refuser découle du choix de la maison : jamais Meta sur la création.*
 
-## Lead gen : formulaire ou landing
+- **Navigation produit**, allumée par défaut le 28/10/2026 sur les annonces existantes : elle
+  détourne le clic avant le site et casse le trajet annonce, page, formulaire, CRM. À refuser dans
+  l'avis d'Ads Manager, compte par compte (aucune API connue).
+- **Tests d'IA générative** (page générée à la place du site) : à couper dans les paramètres
+  publicitaires de chaque compte.
+- **Vitrine de produits** : Meta peut l'accrocher seul à une créa depuis la v27 de l'API ; chaque créa posée précise qu'elle est coupée.
+- **Conditions du libre-service au 30/10/2026** : Meta peut faire des tests sur la diffusion et les prix, lit les
+  sites avec des robots, et l'annonceur répond des contenus générés par l'IA. À dire au client.
 
-- Instant forms gagnent au CPL, la landing gagne au coût par opportunité QUALIFIÉE.
-  Piège documenté : CPL affiché 8 £, coût réel par conversation qualifiée 80-120 £
-  (40 % des leads ne se souviennent pas d'avoir soumis).
-- Réglages qui sauvent la qualité d'un instant form : variante **Higher Intent**
-  (+15-25 % de conversion lead→RDV pour +10-20 % de CPL), 1-3 questions qualifiantes,
-  jamais plus de 5 champs.
-- Landing page justifiée si elle convertit > 15 %.
-- **Speed-to-lead est un levier client, pas média** : contact < 5 min = 9× plus de
-  qualification. À poser dans les attentes de l'annonceur, pas dans les réglages.
-- Ordres de grandeur CPL 2026 : B2C froid 4-18 €, services locaux 8-35 €, B2B froid
-  25-75 €, prise de RDV 60-150 €.
+## Signal et optimisation
+
+*Section lue ailleurs, sauf mention.*
+
+- **Pixel et API de conversions ensemble, dédupliqués par `event_id`** : l'hybride capte 90 à 98 %
+  des événements contre 60 à 80 % pour le pixel seul. Qualité de correspondance visée au-dessus de
+  6 sur 10.
+- **Optimiser sur un événement qui produit au moins 50 occurrences par semaine.** Un événement rare
+  reste en apprentissage limité ; remonter d'un cran dans l'entonnoir tant que le volume ne suit
+  pas.
+- **Conversion Leads** : renvoyer les étapes du CRM (rendez-vous, qualifié) par l'API de
+  conversions et optimiser sur l'étape aval. Prérequis : formulaire Meta, environ 50 contacts par
+  semaine, étape atteinte par 1 à 40 % des contacts sous 28 jours, envoi au moins quotidien.
+  Atteignable dès 10 à 15 k€ par mois en B2C.
+- **Le lead qualifié SANS formulaire Meta** (en test, pas de doc Meta) : objectif Prospects, lieu
+  Site web, « Maximiser le nombre de prospects qualifiés », deux événements dans l'ordre (Lead, puis
+  l'étape CRM renvoyée). C'est la voie pour Typeform, Tally ou HubSpot.
+- L'intégration native HubSpot envoie les étapes de cycle de vie à l'API de conversions
+  (formulaires HubSpot seulement, à partir de la création de l'événement).
+- **Ce qui relance l'apprentissage** : budget de ±20 % (règle de praticiens), stratégie d'enchère,
+  audience, ajout de visuels, changement d'événement. Les visuels de la semaine s'ajoutent quand
+  même (méthode générale).
+- Meta bloque une heure au-delà de 4 changements de budget par heure sur un ensemble.
+
+## Formulaire Meta ou page
+
+*Section lue ailleurs, sauf mention.*
+
+- **Formulaire Meta contre page : pas de verdict** (mesuré en production, les résultats se
+  contredisent d'un client à l'autre). Le formulaire donne le plus de contacts au coût le plus bas,
+  sans quitter Facebook ni Instagram, mais moins qualifiés ; la page gagne au coût par contact
+  QUALIFIÉ quand elle convertit (au-dessus de 15 %, elle se justifie).
+- **Un formulaire Meta qui trie** : une à trois questions à choix posées avant les coordonnées,
+  jamais plus de cinq champs. Le type « avec relecture » (Higher Intent : la personne relit ses
+  coordonnées avant l'envoi) donne moins de contacts, plus sérieux. **La vérification du téléphone
+  par SMS** supprime les faux numéros et les robots, au prix d'un peu moins de contacts ; elle exige
+  le téléphone dans les questions (choix de la maison).
+- Sans site, le formulaire marche quand même : la page de confidentialité peut être fournie au nom
+  de l'entreprise, et l'écran de fin renvoyer à sa page Facebook.
+- **Champs cachés d'un formulaire Meta : `utm_source` et `utm_medium` seuls, jamais
+  d'`utm_campaign`** (choix de la maison). Tout autre champ caché se demande avant.
+- **Un ensemble « site + formulaire » exige le VRAI lien du site sur chaque annonce** (vu en
+  production). Meta envoie une partie des clics vers le site, une autre vers le formulaire. Le lien de
+  façade `http://fb.me/` ne vaut que pour un ensemble au formulaire SEUL ; posé sur un ensemble
+  mixte, il envoie les clics sur Facebook. Avant la pose, lire la destination de l'ensemble ; après,
+  relire le lien de chaque annonce chez Meta.
+- Lu ailleurs : le formulaire gagne au coût par contact, la page au coût par opportunité qualifiée. Piège
+  documenté : coût par contact affiché 8 £, coût réel par conversation qualifiée 80 à 120 £ (40 %
+  des contacts ne se souviennent pas d'avoir rempli).
+- Après l'allumage, le lead d'essai d'un formulaire Meta passe par l'outil de test de Meta
+  (developers.facebook.com/tools/lead-ads-testing).
+- Ordres de grandeur du coût par contact en 2026 : B2C froid 4 à 18 €, services locaux 8 à 35 €,
+  B2B froid 25 à 75 €, prise de rendez-vous 60 à 150 €.
+
+## Application à faire installer
+
+- **Une campagne d'installations par magasin** (App Store ou Google Play), l'annonce montrée seulement sur
+  les téléphones de ce magasin.
+- Meta doit connaître l'application et en recevoir les installations (réglé par le développeur) ;
+  sinon, une campagne de contacts en attendant.
+- **Sur iPhone, Meta ne voit qu'une partie des installations, et en retard** (règles d'Apple) : le
+  dire avec chaque chiffre.
+
+## Les concurrents
+
+- Dans la bibliothèque publicitaire de Meta, **ne garder que des annonceurs qui ont au moins 10
+  annonces en diffusion et une annonce qui dure depuis 3 semaines** : sous ce seuil, ce n'est pas
+  une preuve que ça marche (choix de la maison).
 
 ## Les erreurs qui coûtent le plus cher, dans l'ordre
 
-1. La segmentation par intérêts / multi-ad-sets (la structure 2019-2022) : fragmente
-   le signal, rien ne sort du learning.
-2. Un étage retargeting à petit budget : non incrémental, redondant, inapprenant.
-3. Toucher aux campagnes pendant le learning.
-4. Optimiser le CPL au lieu du coût par lead QUALIFIÉ : sans boucle CRM, l'algo
-   apprend à trouver des remplisseurs de formulaires.
-5. 5 créas recyclées pendant 2 mois : pénalité CPM sous Andromeda.
-6. Pixel seul sans CAPI.
-7. Événement d'optimisation trop rare pour le budget.
-8. Broad sans surveillance des breakdowns démographiques.
-9. Croire le reporting Advantage+ sur parole.
+*Section lue ailleurs, sauf mention.*
+
+1. Multiplier les ensembles : le signal se fragmente, rien ne sort de l'apprentissage. Un
+   ensemble large et un ensemble d'intérêts côte à côte ne comptent pas comme une erreur.
+2. Un étage de retargeting à petit budget : non incrémental, redondant.
+3. Toucher aux campagnes pendant l'apprentissage.
+4. Optimiser le coût par contact là où le lead qualifié se lit, sans boucle CRM : Meta apprend à
+   trouver des remplisseurs de formulaires.
+5. Cinq créas recyclées pendant deux mois.
+6. Le pixel seul, sans API de conversions.
+7. Un événement d'optimisation trop rare pour le budget.
+8. Le large sans surveiller la dépense par âge et par sexe.
+9. Croire le rapport d'Advantage+ sur parole.
+10. Une annonce d'un ensemble « site + formulaire » posée avec `http://fb.me/` comme lien (vu en
+    production).

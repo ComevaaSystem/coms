@@ -71,6 +71,8 @@ Le script ne juge pas le rendu. Sur la capture de chaque section, vérifier :
    tolère pas ailleurs.
 6. **Cohérence avec la destination** : le CTA promet ce que la landing ou le formulaire tient.
 7. **Paires de test** : les deux concepts d'une paire ne diffèrent que par le traitement.
+8. **Aplats ajustés** : chaque fond derrière un texte (blanc, étiquette, surlignage) s'arrête à sa ligne
+   la plus longue plus ses marges. Un vide à droite du texte est un défaut, sur chaque visuel.
 
 Tout point de relecture qui n'est pas corrigé dans la foulée part dans la section "ce qui revient au DA"
 de la livraison.

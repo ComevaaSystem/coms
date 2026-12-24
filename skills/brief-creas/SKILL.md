@@ -49,7 +49,11 @@ Sortir 5 à 6 axes maximum. Chaque axe est **un bénéfice distinct**, pas une v
 - **Preuve** n'est pas un bénéfice, c'est un véhicule. C'est qui porte le message (un pair, un client, un chiffre d'adoption). Presque toujours le format vidéo prioritaire quand le referral marche.
 - **Objection** traite le frein principal identifié en étape 0. Souvent le meilleur script du lot, et presque toujours oublié.
 
-**Priorisation à recommander :** 3 axes au lancement, portant des bénéfices vraiment différents pour que les learnings soient nets. Confiance et Preuve partent en vague 2, pas en accroche froide. Jamais en retargeting : la méthode n'en fait pas, tout tourne en audience large.
+**Priorisation à recommander :** 3 axes au lancement, portant des bénéfices vraiment différents pour que les learnings soient nets. Confiance et Preuve partent en vague 2, pas en accroche froide. Jamais en retargeting : la méthode n'en fait pas, le tri se fait après le clic.
+
+**Pour départager les axes validés au démarrage d'un compte** (jamais sur un compte qui tourne et a déjà trouvé ses axes gagnants), proposer un test des propositions de valeur : 2 à 4 axes selon le volume de leads et le budget (20 € par jour et par campagne), une campagne Meta par axe, 21 jours. Le verdict se lit dans la régie d'abord, dans le CRM ensuite. La gagnante s'adapte ensuite à chaque réseau, jamais recopiée.
+
+**Chaque axe dit l'étape de conscience qu'il vise** (1 ne se pose pas la question, 2 connaît le problème, 3 cherche une solution, 4 compare les offres, 5 connaît la marque) et ses messages partent de cette étape. Un lot d'axes qui ne parle qu'aux étapes 3 à 5 le dit et propose au moins un axe pour les étapes 1 et 2.
 
 **Un axe reste en brouillon tant que le consultant ne l'a pas validé explicitement.** Une fois validé, il se consigne avec sa fiche complète (nom, bénéfice, genre, faits, messages), là où le brief suivant et le plan le reliront. Un brouillon écarté se retire, il ne traîne pas.
 
