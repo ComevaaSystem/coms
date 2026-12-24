@@ -1,6 +1,6 @@
 ---
 name: understand
-description: Run the discovery interview a senior paid acquisition consultant runs before touching any budget. Maps a business end to end, in lead gen terms: who buys and who signs, how the offer really sells, how leads get dispatched and absorbed, what a signed customer is worth, what would make the mission a success. Works on your own business or one you manage for someone else. Trigger whenever a business needs to be understood before planning or launching paid campaigns, at the start of an engagement, before a media plan, or when campaigns underperform and nobody can say why. Run this first.
+description: 'Run the discovery interview a senior paid acquisition consultant runs before touching any budget. Maps a business end to end, in lead gen terms: who buys and who signs, how the offer really sells, how leads get dispatched and absorbed, what a signed customer is worth, what would make the mission a success. Works on your own business or one you manage for someone else. Trigger whenever a business needs to be understood before planning or launching paid campaigns, at the start of an engagement, before a media plan, or when campaigns underperform and nobody can say why. Run this first.'
 ---
 
 # understand
