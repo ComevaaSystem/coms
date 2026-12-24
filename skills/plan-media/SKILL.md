@@ -103,8 +103,8 @@ pas après. À chaque étape :
 
 ## La forme cible
 
-Sur Meta aujourd'hui, **les audiences larges gagnent** (Advantage+ : le ciblage large
-surperforme les segments manuels), les audiences d'intérêt en second choix. On ne
+Sur Meta aujourd'hui, **audience large et audience d'intérêts se valent** (détail dans le
+skill `meta-ads`) : on lance les deux et on garde celle qui gagne. On ne
 découpe pas l'audience avant le clic, on la ramène et on la qualifie après : par le
 parcours, puis par le CRM. **Jamais de retargeting** : c'est une doctrine périmée, pas
 la méthode, et la proposer est une faute, pas une option à discuter. Les angles de bas
@@ -119,13 +119,18 @@ FIL ROUGE marque  → dessous, souvent sans budget propre
 
 - La générique ramène la majorité du trafic. Un focus se JUSTIFIE, il ne se distribue
   pas : « chaque produit a sa campagne » est un tableur recopié, pas une structure.
-- **La lisibilité client est une justification valable de focus** (une école qui
-  panique sans campagne Master identifiable), mais elle se dit, et l'écart au ratio se
+- **La lisibilité client est une justification valable de focus** (un annonceur
+  qui veut retrouver son offre phare dans le compte), mais elle se dit, et l'écart au ratio se
   challenge à voix haute.
 - Le dispatch est une décision de plan. S'il n'existe pas, sa construction FAIT PARTIE
   du plan.
 - Une campagne TESTE plusieurs propositions de valeur dans ses créas ; elle se nomme
-  par son offre, jamais par son angle.
+  par son offre, jamais par son angle. Seule exception : le test des propositions de valeur au
+  démarrage d'un compte (voir `brief-creas`).
+- **Chaque campagne et chaque reco du plan disent l'étape de conscience qu'elles visent**
+  (1 ne se pose pas la question, 2 connaît le problème, 3 cherche une solution, 4 compare
+  les offres, 5 connaît la marque). Le plan se relit par étape : une étape sans reco se dit
+  au client. Une étape n'est pas une audience, c'est l'accroche de la créa qui la choisit.
 - Répartition par étage à poser aussi : conversion / considération / notoriété (point
   de départ 70/20/10), avec des exemples de contenu par étage. La considération est
   souvent PONCTUELLE, pas continue.
@@ -139,8 +144,8 @@ Quatre questions, toujours, avant toute lecture :
 1. **Quel est l'objectif de CE plan ?** Full opérationnel et applicable, ou rassurer et
    montrer la maîtrise ? Ça change le CONTENU, rarement la structure.
 2. **Quels canaux je gère pour ce client ?** Et si un budget est annoncé : couvre-t-il
-   TOUTES les régies ou seulement la mienne ? Vu en vrai : un budget « Meta » qui
-   couvrait Meta + Google, le plan aurait réparti 2,5 fois trop.
+   TOUTES les régies ou seulement la mienne ? Un budget annoncé pour une
+   régie en couvre parfois deux, et le plan répartit alors trop d'argent.
 3. **Sur quelle période ?** Aucun défaut.
 4. **Quel client, et quelle année de travail ?**
 
@@ -229,7 +234,8 @@ longueur, mise en forme, motifs bannis, leçons déjà payées.
 - Mettre le budget au centre quand le consultant a dit que le sujet est ailleurs.
 - Deviner la structure au lieu de la faire valider.
 - Une campagne par ligne du tableur budgétaire.
-- Coller un axe par campagne au lieu de tester plusieurs propositions dedans.
+- Coller un axe par campagne au lieu de tester plusieurs propositions dedans (sauf le test des
+  propositions de valeur au démarrage d'un compte, voir `brief-creas`).
 - Proposer du retargeting. Réflexe de marketeur d'avant, contraire à la méthode.
 - Inventer une promesse, fabriquer une date, reformuler le consultant.
 - Prendre le premier chiffre trouvé pour le budget, ou un budget multi-régies pour un
@@ -240,7 +246,8 @@ longueur, mise en forme, motifs bannis, leçons déjà payées.
 
 ## Les doctrines plateforme
 
-`meta-ads`, `google-ads`, `linkedin-ads` portent l'état de l'art 2026 de chaque régie
+`methode-ads` se lit d'abord : les règles communes et le partage du budget entre régies.
+`meta-ads`, `google-ads`, `linkedin-ads` portent ensuite l'état de l'art 2026 de chaque régie
 (structures, seuils de données, formats, mesure). Le plan décide où va le budget ; ces
 skills disent comment le compte se travaille. Les charger dès que l'arbitrage touche la
 plateforme concernée.
