@@ -43,7 +43,7 @@ quand même. Seule exception : les choix de sécurité, qui tiennent toujours.
   ailleurs, ils se perdent sans bruit. Puis : qui rappelle, et en combien de temps (le jour
   même ; un contact rappelé en moins de 5 minutes se qualifie bien plus souvent, lu ailleurs).
 - **Après l'allumage, un lead d'essai**, vérifié là où les leads doivent arriver.
-- **La régie compte plus de contacts que le CRM** (20 à 40 % de plus, prouvée en production) : un
+- **La régie compte plus de contacts que le CRM** (nettement plus, prouvée en production) : un
   chiffre dit toujours d'où il vient.
 
 ## Allumer, couper, retoucher
@@ -134,7 +134,7 @@ quand même. Seule exception : les choix de sécurité, qui tiennent toujours.
 - **Plusieurs villes, agences ou sites : la structure suit le budget**. Un
   budget fixé par ville : une campagne par ville. Un budget global : une campagne, une ville par
   ensemble, avec au besoin une part minimale et maximale en % par ensemble.
-- **Un hameçon léger (diagnostic, quiz, guide) coûte 3 à 8 fois moins par contact qu'une
+- **Un hameçon léger (diagnostic, quiz, guide) coûte plusieurs fois moins par contact qu'une
   demande directe** (prouvée en production ; ce que ces contacts deviennent n'est pas mesuré).
 
 ## Tester
