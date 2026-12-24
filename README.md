@@ -85,7 +85,7 @@ and what changed in the skills because of it.
 
 ## Status
 
-Version 0.4.0. Fourteen skills are live: `understand`, `plan-media`, `methode-ads`, `meta-ads`,
+Version 0.4.1. Fourteen skills are live: `understand`, `plan-media`, `methode-ads`, `meta-ads`,
 `google-ads`, `linkedin-ads`, `brief-creas`, `brief-ugc`, `brand-kit`, `kit-components`,
 `kit-creatives`, `figma-ads`, `relecteur-fr`, `playbook`. `analyze` and `steer` come next.
 

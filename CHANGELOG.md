@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.1] - 2026-12-24
+
+Changed: `methode-ads` states two rules in words rather than ranges.
+
 ## [0.4.0] - 2026-12-24
 
 **The rules every platform shares get their own skill.**
