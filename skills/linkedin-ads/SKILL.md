@@ -1,122 +1,142 @@
 ---
 name: linkedin-ads
-description: Doctrine LinkedIn Ads 2026 : quand le canal se justifie (seuils d'ACV), ciblage Function+Seniority sans sur-découper, Thought Leader Ads, Lead Gen Forms, enchères manual CPC, spécificités UE (pas de Conversation Ads, pas de ciblage groupes). Déclencher dès qu'il est question de stratégie, structure, audit ou optimisation LinkedIn Ads pour un client, en appui de plan-media. Ne remplace pas le plan : dit comment la plateforme se travaille en 2026.
+description: 'Le playbook LinkedIn Ads : quand le canal se justifie (panier, budget), les trois réglages qui décident de 30 % du budget, ciblage fonction et niveau sans sur-découper, formats (annonces de dirigeants, documents), formulaires Lead Gen, mesure sur un cycle long. Déclencher dès qu''il est question de stratégie, structure, pose, audit ou optimisation LinkedIn pour un client, après la méthode générale (methode-ads) et avant le playbook du client.'
 ---
 
-# LinkedIn Ads : doctrine 2026
+# LinkedIn Ads : le playbook
 
-Matière recoupée en août 2026 (doc officielle, benchmarks Dreamdata/Pettauer Europe,
-AJ Wilcox/B2Linked, sources higher ed). **Avant tout arbitrage important, vérifier en
-ligne ce qui a bougé.** Ce fichier donne la doctrine et les ordres de grandeur, pas un
-état gelé.
+Se lit après la méthode générale (`methode-ads`), qui porte ce qui vaut sur toutes les régies et
+ce qui l'emporte quand deux règles se croisent. **Avant tout arbitrage important, vérifier en ligne
+ce qui a bougé.**
 
-Articulation : `plan-media` décide où va le budget ; ce skill dit comment la plateforme
-se travaille. Doctrine maison : pas de retargeting. Sur LinkedIn, la couche de
-familiarité s'obtient par les Thought Leader Ads et la fréquence naturelle d'une
-audience moyenne, pas par un étage retargeting.
+Chaque règle porte sa marque : **prouvée en production**, **lue ailleurs** (doc LinkedIn, benchmarks
+Dreamdata et Pettauer, AJ Wilcox) ou **choix de la maison**. Une section annonce la sienne en tête ;
+une ligne qui en porte une autre le dit.
+
+**Vocabulaire** : depuis 2026, Campaign Manager appelle « campagne » ce que ce playbook
+nomme groupe, et « Ad set » ce qu'il nomme campagne.
+
+## Les choix de la maison sur LinkedIn
+
+- **Jamais d'Audience Network**, sur aucune campagne (`offsiteDeliveryEnabled` coupé).
+- **Jamais de retargeting** : la familiarité s'obtient par les annonces de dirigeants et la
+  fréquence naturelle d'une audience moyenne.
+- **Aucune liste de clients.** Une liste d'entreprises CIBLES (ABM) reste permise.
+- **Chaque annonce porte une adresse externe, formulaire Lead Gen compris** : sa page d'arrivée en
+  https, avec ses UTM.
+- **Enchère à la conversion par défaut, jamais au clic.**
+- **Une annonce LinkedIn part d'une proposition de valeur qui a gagné ailleurs**, réécrite dans un
+  registre professionnel, jamais recopiée d'une autre régie.
 
 ## D'abord : est-ce que LinkedIn se justifie ?
 
-La question précède toute structure. Les CPC vont de 4-5 € (Europe, large) à 15-20 €
-(C-suite étroit) : ça ne se rentabilise pas sur tout.
+*Section lue ailleurs.*
 
-- **ACV / panier < 5-8 k€ : ne pas y aller.** Meta ou Google feront mieux.
-- Zone grise 8-15 k€ : possible avec Lead Gen Forms + offre forte.
-- **Sweet spot : ACV 15-150 k€**, cycle 30+ jours.
-- Santé : un coût par SQL sain = **3-8 % de l'ACV**.
-- Application maison : formations executive/MBA (5-40 k€ de frais) → oui. SaaS PME →
-  seulement si l'ACV dépasse ~5-8 k€/an. Recrutement étudiant initial à faibles
-  frais → non, Meta est meilleur ; LinkedIn ne vaut que sur les programmes chers ou
-  les cibles en poste (alternance, executive, MSc internationaux).
-- Sous 1 000 €/mois, le canal ne tourne pas proprement. Plancher utile : une campagne
-  à 500-1 000 €/mois.
+Les CPC vont de 4 à 5 € (Europe, large) à 15 à 20 € (dirigeants, étroit) : ça ne se rentabilise pas
+sur tout.
+
+- **Panier (valeur d'un contrat) sous 5 à 8 k€ : ne pas y aller.** Meta ou Google feront mieux.
+- Zone grise, 8 à 15 k€ : possible avec les formulaires Lead Gen et une offre forte.
+- **Le bon terrain : un panier de 15 à 150 k€**, un cycle de 30 jours et plus.
+- Santé : un coût par lead qualifié sain vaut **3 à 8 % du panier**.
+- Formations chères (executive, MBA) : oui. SaaS pour PME : seulement au-dessus de 5 à 8 k€ par an.
+  Recrutement d'étudiants à faibles frais : non, Meta est meilleur.
+- **Sous 1 000 € par mois, le canal ne tourne pas proprement.** Plancher utile : une campagne à 500
+  à 1 000 € par mois.
 
 ## Les trois réglages qui décident de 30 % du budget
 
-À faire au setup, TOUJOURS (les deux premiers sont actifs par défaut) :
+*Section lue ailleurs, sauf l'Audience Network : choix de la maison.* À faire à chaque création ;
+les deux premiers sont allumés par défaut.
 
-1. **Audience Expansion : OFF.** Le ciblage est la seule raison de payer le premium
-   LinkedIn ; l'expansion le dilue.
-2. **LinkedIn Audience Network : OFF** sur toute campagne de conversion. −30-40 % de
-   CPM mais −50 %+ de qualité de lead.
-3. Géo en **« permanent location »**, pas « recent », sinon on paie les voyageurs.
+1. **Audience Expansion : coupée.** Le ciblage est la seule raison de payer LinkedIn ; l'expansion
+   le dilue.
+2. **LinkedIn Audience Network : coupé** (lu ailleurs : −30 à 40 % de coût par mille, mais −50 % et
+   plus de qualité de lead).
+3. **Zone en « lieu permanent »**, pas « récent » : sinon on paie les voyageurs.
 
-## Ciblage : « large » se traduit ici en « pas de sur-découpage »
+## Ciblage : « large » veut dire « pas de sur-découpage »
 
-Sur LinkedIn, le critère professionnel EST le produit : la doctrine « large » ne veut
-pas dire zéro critère, elle veut dire :
+*Section lue ailleurs.*
 
-- **UNE audience par campagne, définie par Job Function + Seniority + géo** : le combo
-  recommandé par LinkedIn même, plus large et moins cher que les titres (~30 % des
-  membres ont des titres non standard). Jamais dix micro-segments par titre.
-- Un découpage ne se paie que si chaque cellule garde **50 k+ membres** et ~30 €/jour.
-- Taille optimum : **50 000-300 000**. Sous 10 000, le CPM explose (65-120 $ contre
-  20-38 $ en large) et l'audience s'épuise. Pour de l'executive France, 30-80 k est
-  normal.
-- **Company list (ABM)** dès 1 000 entreprises uploadées : la meilleure pratique SaaS.
-- **UE : le ciblage par groupes n'existe plus** (DSA, 2024) et **les Conversation/
-  Message Ads n'existent plus depuis 2022**. Tout plan qui les contient est du
-  recyclage américain.
+Sur LinkedIn, le critère professionnel EST le produit. « Large » ne veut pas dire zéro critère :
 
-## Formats 2026
+- **UNE audience par campagne, définie par fonction, niveau hiérarchique et zone** : le combo que
+  LinkedIn recommande, plus large et moins cher que les intitulés de poste (environ 30 % des membres
+  ont un intitulé non standard). Jamais dix micro-segments par intitulé.
+- Un découpage n'est rentable que si chaque cellule garde **50 000 membres** et environ 30 € par jour.
+- **Taille idéale : 50 000 à 300 000 membres.** Sous 10 000, le coût par mille explose et l'audience
+  s'épuise. Pour des dirigeants en France, 30 000 à 80 000 est normal.
+- **Liste d'entreprises (ABM)** dès 1 000 entreprises : la meilleure pratique en SaaS.
+- **UE : le ciblage par groupes n'existe plus** (DSA, 2024), **les Conversation et Message Ads non
+  plus** depuis 2022. Un plan qui les contient est du recyclage américain.
 
-- **Thought Leader Ads = le format dominant.** Posts organiques de dirigeants/employés
-  sponsorisés (l'auteur du post autorise, puis on amplifie ; ça ne se crée pas dans
-  Campaign Manager). CTR ×4-6 et CPC divisé par 4-6 vs single image selon les mesures ; en
-  higher ed, CTR ×1,7. Photo candide > studio, lien dans le dernier quart du texte, la
-  couche organique doit exister D'ABORD. Parfait pour le recrutement : posts du
-  directeur de programme, d'alumni, de professeurs. Attention : les CTR spectaculaires
-  circulant (17 %) viennent d'agences qui vendent du TLA.
-- **Document Ads** : meilleur format lead gen mesuré (~23 % de complétion). 70-80 % du
-  volume en UNGATED, gater seulement le mid/bottom funnel, 2-3 pages de preview, que
-  des assets à valeur autonome (benchmark, guide), jamais la plaquette entreprise.
-- **Single image** : le cheval de trait, CTR en baisse (0,4-0,65 %, EMEA sous la
-  moyenne). 3-4 variantes par campagne.
-- **Vidéo** : < 30 s, sous-titres obligatoires.
+## Formats
 
-## Structure et enchères
+*Section lue ailleurs.*
 
-- À 1 000-3 000 €/mois : **UNE campagne**, une audience, 3-4 créas, Lead Gen Forms.
-  À 5 000-10 000 € : 2-3 campagnes dont une couche TLA. Répartition 80 % prouvé /
-  20 % test. Sur-découper (6 campagnes de 300 €) = zéro donnée exploitable partout.
-- **Manual CPC, toujours, à petit budget.** Maximum Delivery est construit pour
-  dépenser le budget, pas pour minimiser le CPL. Démarrer ~30 % sous la fourchette
-  suggérée, attendre 2-3 jours, remonter par paliers. Ne passer en Max Delivery que si
-  le CTR tient ≥ 0,9 % une semaine, et jamais sur une petite audience qui s'épuise.
-- **Accelerate (campagnes IA)** : conçu pour 50 k+ membres, active l'Audience Network
-  et l'expansion par défaut. Les −42 % de CPA annoncés viennent de LinkedIn seul, sans
-  validation tierce. Classic par défaut ; Accelerate en test encadré seulement.
+- **Les annonces de dirigeants (Thought Leader Ads) dominent** : des posts de dirigeants ou
+  d'employés sponsorisés, que l'auteur autorise. Taux de clic de 4 à 6 fois celui d'une image seule
+  selon les mesures. Photo prise sur le vif plutôt qu'en studio, lien dans le dernier quart du
+  texte, et la présence organique doit exister D'ABORD. Les taux de clic spectaculaires qui
+  circulent (17 %) viennent d'agences qui vendent ce format.
+- **Annonces document** : le meilleur format mesuré pour des leads (environ 23 % de complétion). 70
+  à 80 % en accès libre, le formulaire seulement en milieu et bas d'entonnoir, 2 à 3 pages d'aperçu,
+  que des contenus qui valent par eux-mêmes (étude, guide), jamais la plaquette.
+- **Image seule** : le format de base, taux de clic en baisse (0,4 à 0,65 %). 3 à 4 variantes par
+  campagne.
+- **Vidéo** : moins de 30 secondes, sous-titres obligatoires.
 
-## Lead Gen Forms vs landing
+## Structure
 
-- LGF : conversion ~13 % vs 2,35 % (5×), CPL −30-50 %. Landing : taux de SQL +20-40 %.
-- Arbitrage : LGF pour les contenus (brochure, webinar, étude) ; landing pour
-  démo/RDV/candidature où la qualité prime.
-- **UNE question qualifiante non pré-remplie** dans chaque LGF (niveau visé, échéance) :
-  elle filtre les curieux sans tuer la conversion.
-- **Synchro CRM native dès le jour 1** (HubSpot) : un lead contacté < 5 min convertit
-  9× mieux. Un export CSV hebdo détruit la valeur du format. Vérifier que l'origine
-  campagne arrive côté CRM (une correspondance explicite entre chaque paramètre
-  d'URL et sa propriété CRM).
+*Section lue ailleurs, sauf mention.*
 
-## Mesure : le canal se juge dans le CRM, sur 6-12 mois
+- **De 1 000 à 3 000 € par mois : UNE campagne**, une audience, 3 à 4 créas, formulaires Lead Gen.
+  De 5 000 à 10 000 € : 2 à 3 campagnes dont une d'annonces de dirigeants. 80 % sur ce qui est
+  prouvé, 20 % en test. Six campagnes à 300 € ne donnent aucune donnée exploitable.
+- **Accelerate (campagnes IA)** : conçu pour 50 000 membres et plus, allume l'Audience Network et
+  l'expansion par défaut ; les −42 % de coût annoncés viennent de LinkedIn seul. Classique par
+  défaut ; Accelerate en test encadré seulement.
 
-- Cycle B2B moyen : 272 jours. Sur un mois isolé, LinkedIn aura TOUJOURS l'air cher et
-  improductif ; le juger là est l'erreur, pas le canal.
-- **Conversions API** : −20 % de CPA, +31 % de conversions attribuées en moyenne.
-- **Revenue Attribution Report** : connexion CRM, fenêtre 365 jours, attribution au
-  niveau entreprise, fait pour les cycles longs (candidature à N+1 comprise).
-- CPL réalistes Europe : 75-150 € en LGF, 100-200 €+ en landing. Executive : 50-120 €
-  le lead brochure/événement. « Un CPL de 80 € en SQL bat un CPL de 30 € en déchets. »
+## Formulaire Lead Gen ou page
+
+*Section lue ailleurs, sauf mention.*
+
+- **Un hameçon léger coûte bien moins par contact qu'une demande directe** (vu en production, petit
+  volume : une tendance, pas une preuve).
+- Formulaire Lead Gen : environ 13 % de conversion contre 2,35 % pour une page (5 fois plus), coût par contact
+  −30 à 50 %. Page : taux de leads qualifiés +20 à 40 %. Le formulaire pour les contenus (brochure,
+  webinaire, étude) ; la page pour une démo, un rendez-vous, une candidature.
+- **UNE question qui trie, non préremplie**, dans chaque formulaire (niveau visé, échéance).
+- **La synchro vers le CRM se vérifie au lancement** : un export hebdomadaire détruit la valeur du
+  format.
+- **Modifier un formulaire publié le remet en revue et bloque toutes ses annonces** : c'est une
+  coupure de diffusion, à annoncer avant. Un formulaire se crée en brouillon, après validation du
+  texte.
+
+## Mesure : le canal se juge sur 6 à 12 mois
+
+*Section lue ailleurs.*
+
+- Cycle B2B moyen : 272 jours. Sur un mois isolé, LinkedIn aura TOUJOURS l'air cher : l'erreur
+  est de le juger là, pas d'avoir choisi ce canal. Le coût par contact du premier verdict se lit en
+  tenant compte de ce cycle.
+- **API de conversions** : −20 % de coût par acquisition, +31 % de conversions attribuées en
+  moyenne.
+- **Revenue Attribution Report** : connexion au CRM, fenêtre de 365 jours, attribution au niveau de
+  l'entreprise, fait pour les cycles longs.
+- Coûts par contact réalistes en Europe : 75 à 150 € en formulaire, 100 à 200 € et plus en page.
 
 ## Les erreurs qui coûtent le plus cher, dans l'ordre
 
-1. Audience Network + Expansion laissés actifs (~30 % du budget).
-2. Max Delivery dès le lancement.
-3. Sur-découper le budget en micro-campagnes.
-4. LGF sans question qualifiante ni synchro CRM, ou landing pour un lead magnet.
-5. Optimiser au CPL au lieu du pipeline.
-6. Recycler un plan US (Conversation Ads, ciblage groupes, inexistants en UE).
-7. Ignorer les TLA « parce qu'il n'y a pas d'organique » : c'est la couche à
+*Section lue ailleurs.*
+
+1. L'Audience Network et l'expansion laissés allumés (environ 30 % du budget).
+2. Le budget découpé en micro-campagnes.
+3. Un formulaire sans question qui trie ou sans synchro vérifiée, ou une page pour un contenu à
+   télécharger.
+4. Optimiser le coût par contact au lieu du pipeline.
+5. Recycler un plan américain (Conversation Ads, ciblage par groupes : inexistants dans l'UE).
+6. Ignorer les annonces de dirigeants « parce qu'il n'y a pas d'organique » : c'est la couche à
    construire en premier.
-8. Juger le canal sur 30 jours quand le cycle en fait 272.
+7. Juger le canal sur 30 jours quand le cycle en fait 272.
