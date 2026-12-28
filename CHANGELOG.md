@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.3] - 2026-12-28
+
+Removed: `SCOPE.md`, a working document. The README says what the system covers.
+
 ## [0.4.2] - 2026-12-28
 
 Changed: `playbook` gains four rules: fill a test board with the shown brand's own copy,
