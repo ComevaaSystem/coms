@@ -111,6 +111,8 @@ chaque changement. Une leçon nouvelle ajuste, remplace ou supprime une ligne ; 
   au clavier.
 - Un lot de visuels passe une épreuve automatique au rendu, puis un relecteur qui n'a pas vu le
   travail ; une épreuve neuve se rejoue sur tout ce qui est déjà validé avant de fusionner.
+- Une planche d'essai se remplit avec les textes de la marque montrée, jamais avec ceux d'un
+  autre métier.
 - L'épreuve des visuels relève : débord, bouton collé à un texte ou une carte, texte trop petit,
   mot seul, texte sur une photo, détouré coupé, logo caché.
 - Un chantier ne se ferme qu'après avoir relu son titre en entier : tout ce qu'il annonce est fait.
@@ -156,8 +158,8 @@ chaque changement. Une leçon nouvelle ajuste, remplace ou supprime une ligne ; 
 - Ce qui tourne à heure fixe naît avec son lancement à la main et avec une alerte dans la messagerie
   de l'équipe, qui part aussi quand rien n'a réussi depuis deux jours.
 - Avant chaque fusion : une revue par des agents qui n'ont pas vu le raisonnement, chaque constat
-  revérifié dans le code ; ce qui part en public se recoupe avec les données privées (un client se
-  reconnaît sans son nom).
+  revérifié dans le code. Les corrections nées de cette revue sont relues elles aussi.
+- Ce qui part en public se recoupe avec les données privées : un client se reconnaît sans son nom.
 - Deux corrections ratées : repartir d'une discussion neuve avec un meilleur brief.
 - Le rapport d'un agent (audit, fusion proposée) se relit dans la source, élément par élément,
   avant d'être proposé : un agent surestime ce qui se fusionne ou se supprime.
@@ -227,6 +229,7 @@ chaque changement. Une leçon nouvelle ajuste, remplace ou supprime une ligne ; 
   rattrapage périodique.
 - Une app Meta n'a qu'une adresse de leads pour toutes ses pages : un déclencheur « Facebook Lead
   Ads » allumé ailleurs la prend sans prévenir ; si plus rien n'arrive, lire l'abonnement de l'app.
+- API : fixer sa version dans chaque appel et garder une trace de chaque refus.
 - API : relever la forme sur un appel brut avec ses propres accès, lire le détail plutôt que la
   liste, mesurer le coût réel d'un appel avant d'automatiser.
 - API paginée : vérifier la page 2 et la dernière (un lien « page suivante » peut revenir même
@@ -249,6 +252,7 @@ chaque changement. Une leçon nouvelle ajuste, remplace ou supprime une ligne ; 
   servi sur place ; un renvoi perd le jeton et débranche chaque utilisateur sans erreur visible.
 - Un service à crédits ou à quota gratuit s'arrête en silence à zéro : recharge automatique ou
   alerte ; si la mise en ligne en dépend, sa consommation se mesure chaque mois.
+- Une solution de secours se teste avec le quota à zéro : elle ne doit pas dépendre du même quota.
 - Une donnée qui ne remonte pas : regarder d'abord à quel compte elle a été rattachée.
 - Un geste fait à la main chez une régie (publier, allumer, rattacher) se relit par l'API avant
   d'enchaîner : l'écran peut dire « fait » quand l'API relit l'ancien état.

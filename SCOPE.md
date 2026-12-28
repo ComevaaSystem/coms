@@ -2,7 +2,7 @@
 
 ## Objectif
 
-Rendre la methode paid de Quentin (Comevaa) installable par n'importe qui comme un
+Rendre la methode paid de Comevaa installable par n'importe qui comme un
 parcours de skills Claude Code, sur le modele de la G-Stack : un consultant senior en
 face de soi, etape par etape, d'un business qu'on decouvre jusqu'aux campagnes qui
 tournent. Objectif numero 1 : la notoriete. La boucle : travail client, skill
@@ -48,7 +48,7 @@ l'entretien dans la langue de l'utilisateur. Documents de travail internes en fr
    l'offre, dispatch, focus, budget, ressources), onboarding inclus. La vitrine du
    repo, le "run this first". A creer depuis entretien-structure.
 2. `media-plan` : decider la strategie. Descendante de plan-media, sans dependance a
-   Campaign. Reecriture complete (inversion de personne, anglais).
+   un outil prive. Reecriture complete (inversion de personne, anglais).
 3. Doctrines regie : `meta-ads`, `google-ads`, `linkedin-ads`. Reecriture anglais et
    anonymisation, structure conservee.
 4. Briefs crea : `static-briefs`, `ugc-briefs`. Reecriture anglais et anonymisation.
@@ -58,8 +58,8 @@ l'entretien dans la langue de l'utilisateur. Documents de travail internes en fr
    perception du travail par le client = les leads + ce qu'on lui raconte. Brief
    d'avant-call (chiffres reconcilies, engagements ouverts, questions du jour),
    conduite du rituel hebdo, restitution d'apres-call (decisions, to-dos,
-   responsables, dates), narration du travail sur le canal quotidien. Fonde sur le
-   bilan des 19 calls reels : tout ce que le consultant delegue a la machine pour
+   responsables, dates), narration du travail sur le canal quotidien. Fonde sur de
+   vrais appels : tout ce que le consultant delegue a la machine pour
    garder la relation, la performance et la maitrise. A creer.
 
 Chaque skill tourne seule sur les documents fournis par l'utilisateur. Aucune
@@ -68,7 +68,7 @@ dependance au MCP Comevaa en V1.
 ## Public contre prive
 
 Tout ce qui est savoir est public. Tout ce qui est etat (memoire client, historique,
-automatisations, le MCP Campaign) est produit, et reste prive. Le MCP est hors V1 :
+automatisations, le MCP) est produit, et reste prive. Le MCP est hors V1 :
 son ouverture se decide apres la sortie du repo et l'usage reel des skills.
 
 ## Licence
