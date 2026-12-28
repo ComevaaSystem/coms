@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2] - 2026-12-28
+
+Changed: `playbook` gains four rules: fill a test board with the shown brand's own copy,
+review the fixes that come out of a review, pin the version in every API call and log each
+refusal, and try a fallback path with the quota at zero. `SCOPE.md` drops references to
+private tooling.
+
 ## [0.4.1] - 2026-12-24
 
 Changed: `methode-ads` states two rules in words rather than ranges.
