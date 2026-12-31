@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.4] - 2026-12-31
+
+Changed: `playbook` gains two rules: a check running in the background always has a time
+limit and says when it hits it, and a deployment marked successful may be a skipped one,
+so only the production deployment counts.
+
 ## [0.4.3] - 2026-12-28
 
 Removed: `SCOPE.md`, a working document. The README says what the system covers.
