@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.5] - 2026-12-31
+
+Removed: `kit-creatives`. Static ads are built with `figma-ads`; animated versions are no
+longer covered. If you installed it, delete the leftover link:
+`rm ~/.claude/skills/kit-creatives`.
+
 ## [0.4.4] - 2026-12-31
 
 Changed: `playbook` gains two rules: a check running in the background always has a time

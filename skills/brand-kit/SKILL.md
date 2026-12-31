@@ -61,8 +61,8 @@ bound to them. Your job is everything before that file.
 ## The kit ships as DESIGN.MD, and DESIGN.MD feeds the commons
 
 Every validated kit produces a `DESIGN.MD` in the kit folder
-(`<kit-folder>/`), next to tokens.json, the CSS sheet, render-meta.json
-and the creatives: the brand book as a single source of truth, readable
+(`<kit-folder>/`), next to tokens.json, the CSS sheet and
+render-meta.json: the brand book as a single source of truth, readable
 by a human and applicable by a machine. Keep that folder where any agent
 (Claude Code, Cursor, others) can read it: a client's kit becomes a
 design brain the client's own tools can plug in, the productized form of
@@ -228,10 +228,10 @@ before the lint is green.
 generation is done, write next to tokens.json a versioned JSON declaring:
 the Figma fileKey, the variable collection ids, the text and effect style
 ids, the pages and their roles, the component variant axes when they
-exist, and a sourceHash of tokens.json. Downstream skills
-(kit-components, kit-creatives) are RENDERERS of this block: they
-rediscover nothing, guess no layer name, fail fast when it is missing,
-and detect kit drift by comparing the hash.
+exist, and a sourceHash of tokens.json. The downstream skill
+(kit-components) is a RENDERER of this block: it
+rediscovers nothing, guesses no layer name, fails fast when it is missing,
+and detects kit drift by comparing the hash.
 
 Then give the handoff in three lines, exactly:
 
