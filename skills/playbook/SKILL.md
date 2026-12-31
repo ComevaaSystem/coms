@@ -142,6 +142,8 @@ chaque changement. Une leçon nouvelle ajuste, remplace ou supprime une ligne ; 
 - Après une panne, relire que le flux tourne encore et ce que les flux suivants ont fait pendant.
 - Build lancé avant toute mise en ligne ; les tests se jugent sur leur nombre d'échecs ; un
   test se prouve rouge sur l'ancienne condition, pas sur l'ancien fichier.
+- Un contrôle lancé en arrière-plan a toujours une durée limite et signale quand il l'atteint ;
+  s'il n'affiche plus rien, il est bloqué, pas « en cours ».
 - Un test qui passe seul mais casse avec les autres cache un défaut jusqu'à preuve du contraire.
 - Un test qui fixe sa date de référence date toutes ses données à partir d'elle, jamais de
   l'heure réelle : sinon il casse un jour sans prévenir.
@@ -178,6 +180,8 @@ chaque changement. Une leçon nouvelle ajuste, remplace ou supprime une ligne ; 
 
 - Une modification n'est en ligne qu'une fois publiée ou déployée : rejouer l'outil jusqu'à y voir
   le nouveau comportement, et ne demander à l'utilisateur de relancer qu'après.
+- Un déploiement affiché « réussi » peut correspondre à un envoi ignoré par l'hébergeur : seul le
+  déploiement de production compte.
 - Une commande que l'utilisateur lance ne lui est donnée qu'une fois le code arrivé dans son
   dossier, et après avoir été lancée à blanc, telle quelle.
 - Serveur MCP : un outil neuf, ou une valeur neuve au catalogue d'un outil, n'est accepté qu'une
@@ -312,7 +316,7 @@ Quand une discussion qui a construit ou modifié un outil se termine :
    existante de ce playbook ou du noyau : l'ajuster, la remplacer ou la supprimer. Une ligne
    neuve seulement si aucune ne couvre le sujet ; en retirer une si possible. D'abord
    chercher le contrôle automatique qui peut tenir la règle à sa place.
-3. Sur son oui, et seulement sur son oui : changer la ligne et dater l'entrée dans le journal
+3. Sur le oui de l'utilisateur, et seulement sur son oui : changer la ligne et dater l'entrée dans le journal
    (avant, après, pourquoi, discussion d'origine).
 4. Rien à retenir : le dire en une ligne (« Playbook : rien à changer »).
 
